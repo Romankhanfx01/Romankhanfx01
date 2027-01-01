@@ -70,7 +70,7 @@
 | Project | What it does |
 |---|---|
 | 🥗 **Halal Guard** | AI food-scanner Flutter app (YOLOv8) — [Google Play](https://play.google.com/store/apps/details?id=com.halalguard.app) |
-| 📰 **World News Channel** | AI news agent — [GitHub Repo](https://github.com/Romankhanfx01/world-news-channel-) |
+| 📰 **World News Channel** | AI news agent — [🌐 Live Demo](https://world-news-channel-live.vercel.app) · [GitHub Repo](https://github.com/Romankhanfx01/world-news-channel-) |
 | ✅ **Task Manager** | Clean Flutter productivity app |
 | 🎨 **Taar Clone** | Pixel-faithful React UI clone |
 | 🤖 **AI Portfolio** | This portfolio with a live voice AI chatbot |
