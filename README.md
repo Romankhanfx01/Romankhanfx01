@@ -21,23 +21,15 @@
 
 </div>
 
-<div align="center">
-<img src="assets/galaxy-banner.webp" width="100%" alt="Milky Way galaxy" />
-<br/>
-<sub>🌌 The Milky Way — 100 billion stars, one engineer building the future</sub>
-</div>
 
----
-
-## 🕳️ Black Hole Core
+## 🌌 Milky Way · Black Hole Core
 
 <div align="center">
-<img src="assets/galaxy-banner.webp" width="100%" alt="Deep space" />
-<br/><br/>
-<img src="https://img.shields.io/badge/🕳️_Event_Horizon-Crossed-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🌌_Milky_Way-Home_Galaxy-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/⭐_Stars-100_Billion-0891b2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🚀_Destination-2070-f59e0b?style=for-the-badge" />
+
+| 🕳️ Event Horizon | 🌌 Milky Way | ⭐ Stars | 🚀 Destination |
+|:---:|:---:|:---:|:---:|
+| **Crossed** | **Home Galaxy** | **100 Billion** | **2070** |
+
 </div>
 
 > *"Even light cannot escape a black hole — but great ideas escape everything."*
