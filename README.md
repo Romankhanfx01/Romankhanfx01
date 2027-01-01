@@ -65,10 +65,6 @@
 
 <div align="center">
 
-<a href="https://github.com/Romankhanfx01/Halal-Guard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Romankhanfx01&repo=Halal-Guard&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Romankhanfx01/world-news-channel-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Romankhanfx01&repo=world-news-channel-&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Romankhanfx01/task-manager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Romankhanfx01&repo=task-manager&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/Romankhanfx01/muhammad-roman-ai-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Romankhanfx01&repo=muhammad-roman-ai-portfolio&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
@@ -86,12 +82,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Romankhanfx01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Romankhanfx01&theme=tokyonight&hide_border=true" height="165" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Romankhanfx01&layout=compact&theme=tokyonight&hide_border=true" height="150" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Romankhanfx01&theme=tokyo-night&hide_border=true&area=true" height="150" />
 
 </div>
