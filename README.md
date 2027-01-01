@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:7c3aed&height=220&section=header&text=Engr%20Muhammad%20Roman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Flutter%20Developer%20%E2%80%A2%20Peshawar%2C%20Pakistan&descAlignY=58&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+Agentic+AI+Systems;RAG+Chatbots+%26+Voice+Agents;Flutter+Apps+People+Love;Welcome+to+2070+%F0%9F%9A%80" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+Agentic+AI+Systems;RAG+Chatbots+%26+Voice+Agents;Flutter+Apps+People+Love;Building+the+Future" alt="Typing intro" />
 
 <br/>
 
@@ -21,20 +21,6 @@
 
 </div>
 
-
-## 🌌 Milky Way · Black Hole Core
-
-<div align="center">
-
-| 🕳️ Event Horizon | 🌌 Milky Way | ⭐ Stars | 🚀 Destination |
-|:---:|:---:|:---:|:---:|
-| **Crossed** | **Home Galaxy** | **100 Billion** | **2070** |
-
-</div>
-
-> *"Even light cannot escape a black hole — but great ideas escape everything."*
-
----
 
 ## 🚀 About Me
 
@@ -84,7 +70,7 @@
 | Project | What it does |
 |---|---|
 | 🥗 **Halal Guard** | AI food-scanner Flutter app (YOLOv8) — [Google Play](https://play.google.com/store/apps/details?id=com.halalguard.app) |
-| 📰 **World News Channel** | AI news agent that gathers and presents world news |
+| 📰 **World News Channel** | AI news agent — [GitHub Repo](https://github.com/Romankhanfx01/world-news-channel-) |
 | ✅ **Task Manager** | Clean Flutter productivity app |
 | 🎨 **Taar Clone** | Pixel-faithful React UI clone |
 | 🤖 **AI Portfolio** | This portfolio with a live voice AI chatbot |
